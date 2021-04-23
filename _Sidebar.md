@@ -1,1 +1,6 @@
-[Home](Home)
+# [Home](Home)
+[Pistols](Pistols)
+- [Handguns](Handguns)
+- [Revolvers]()
+- [Magazines]()
+- [Other]()
