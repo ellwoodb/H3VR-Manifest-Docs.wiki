@@ -2,5 +2,5 @@
 [Pistols](Pistols)
 - [Handguns](Handguns)
 - [Revolvers](Revolvers)
-- [Magazines]()
+- [Magazines](Magazines)
 - [Other]()
