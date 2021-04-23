@@ -1,5 +1,5 @@
 | Name              | Prefab Path                                     |
-| ----------------- |:-----------------------------------------------:|
+|:----------------- |:------------------------------------------------|
 M1911 Longflop | `Assets/Weaponry/Handguns/M1911A1_Longflop.prefab`
 PMR30 | `Assets/Weaponry/Handguns/PMR30.prefab`
 M9A1 | `Assets/Weaponry/Handguns/M9A1.prefab`
